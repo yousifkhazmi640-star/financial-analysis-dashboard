@@ -39,7 +39,7 @@ The headline: revenue and profitability do not line up. The largest market has t
 
 ### Other
 
-* Paseo is the top product: $33M in sales, $4.8M in profit
+* Paseo is the top product: $33.0M in sales, $4.80M in profit
 * October and December are peak sales months
 * Blended profit margin: 14.23%
 
@@ -66,7 +66,6 @@ The headline: revenue and profitability do not line up. The largest market has t
 
 ![Query 1: Sales by Country](query1_sales_by_country.sql.png)
 ![Query 2: Sales by Product](query2_sales_by_product.sql.png)
-![Query 3: Monthly Trend](query3_monthly_trend.sql.png)
 ![Query 4: Sales by Segment](query4_sales_by_segment.sql.png)
 ![Query 5: Profit Margin](query5_profit_margin.sql.png)
 ![Query 6: Top Segments by Country](query6_top_performing_segments_by_country.sql.png)
