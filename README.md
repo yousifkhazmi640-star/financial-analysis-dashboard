@@ -4,7 +4,7 @@
 
 ## Project Overview
 
-Analyzed $118.7M in sales across 5 countries, 5 customer segments, and 6 products to identify where the business actually makes money, and where it is quietly losing it.
+Analyzed $118.7M in sales from a public sample data set across 5 countries, 5 customer segments, and 6 products to identify where the business actually makes money, and where it is quietly losing it.
 
 The headline: revenue and profitability do not line up. The largest market has the weakest margin, and one full segment is operating at a loss.
 
@@ -35,7 +35,7 @@ The headline: revenue and profitability do not line up. The largest market has t
 
 * **USA leads revenue at $25.0M but has the worst margin at 11.97%**
 * **Germany is the most profitable at 15.66%**, followed by France at 15.53%
-* Revenue rank and margin rank are almost inverted
+* The largest market by revenue is the least profitable by margin
 
 ### Other
 
@@ -85,5 +85,5 @@ The headline: revenue and profitability do not line up. The largest market has t
 
 ## Author
 
-**Yousif Khazmi** | Data Analyst
+**Yousif Khazmi** | Finance Student, St. Clair College
 Google Data Analytics Professional Certificate
